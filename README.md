@@ -1,8 +1,12 @@
 # E-Commerce Data Integration & Analytics Pipeline
 
-**Digital Egypt Pioneers Initiative (DEPI)**
+**Digital Egypt Pioneers Initiative (DEPI) · Data Engineer**
 
 How can analysts compare sales across days, channels and product groups when the source has no order IDs? This project combines three H&M CSV files in Azure, isolates invalid records and preserves repeated purchases when it groups sales for reporting.
+
+[![Roadmap from H&M files through Azure storage, Spark validation and the SQL warehouse to two reporting views](docs/retail-roadmap.png)](docs/retail-roadmap.png)
+
+[Open the full-resolution roadmap](docs/retail-roadmap.png) · [Download the one-page PDF](docs/retail-roadmap.pdf)
 
 ## How the data moves
 
